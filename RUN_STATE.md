@@ -6,7 +6,7 @@
 - Account: @jozzy-001; payout wallet sq8Mj2KhKLz6k5ftqgPmEDfUQ4RiqvcRMuQ2yY3Fu8Z
 - Anchor (kit init, first action in session, before any file write): makefun anchor 32a5b20f6081f8f250af3e7353eb9b1527ac5133 round 34319879
 - Repo: https://github.com/jozzy001mail/diff-speed-01-run-20261126
-- HEAD commit: (filled after push; code commit is the one titled "Diff faster: ...")
+- HEAD commit: 370cb09bec40fe7892a85fe45be0ce857ab8ff96
 
 ## What was built
 `solve.js` (dependency-free ES module) + `main.ts` (the kit's driver, kept
